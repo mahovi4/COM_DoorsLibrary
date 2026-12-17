@@ -412,7 +412,7 @@ public class DM : IDM
 
     private void CheckForProblems()
     {
-        if (param.RuchkaAS[0].FromTable.IndexOf("Внимание") >= 0)
+        if (param.RuchkaAS[0].FromTable != null && param.RuchkaAS[0].FromTable.IndexOf("Внимание") >= 0)
             Problems = param.RuchkaAS[0].FromTable;
 
         if (param.Zamok[0].Kod == (short)DM_Zamok1Names.Просам_ЗВ_4)
